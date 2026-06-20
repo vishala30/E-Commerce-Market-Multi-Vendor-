@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi Vendor Marketplace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Multi Vendor Marketplace</h1>
+        <input type="text" id="search" placeholder="Search products...">
+        <div class="cart">
+            🛒 Cart: <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <section class="vendors">
+        <button class="filter-btn" data-vendor="all">All</button>
+        <button class="filter-btn" data-vendor="Tech Store">Tech Store</button>
+        <button class="filter-btn" data-vendor="Fashion Hub">Fashion Hub</button>
+        <button class="filter-btn" data-vendor="Home Decor">Home Decor</button>
+    </section>
+
+    <main id="product-container"></main>
+
+    <script src="script.js"></script>
+</body>
+</html>
